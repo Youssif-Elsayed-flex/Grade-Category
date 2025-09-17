@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grade</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Check Your Grade Category</h2>
+      <input
+        type="number"
+        id="grade"
+        placeholder="Enter your exam grade"
+        min="0"
+        max="100"
+      />
+      <button type="button" onclick="checkGrade()">Submit</button>
+      <div  class="result" id="result"></div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
